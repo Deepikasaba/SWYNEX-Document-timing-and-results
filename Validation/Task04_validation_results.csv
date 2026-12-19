@@ -1,0 +1,4 @@
+﻿test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (16 supplied practice-data records),Outputs match expected_output for all 16 records; T08=1 and all others=0,16/16 records matched; 16 passed,PASS,01_simulation_waveform.png; 02_tcl_console_results.png
+T02,Missing/empty input (synthetic simulation proxy: input_a=X),X (unknown output expected because input_a is unknown and other controlling inputs are 1),X,PASS,02_tcl_console_results.png (T17)
+T03,Constraint violation (synthetic invalid input: input_a=Z),X (unknown output expected for high-impedance input under this combinational expression),X,PASS,02_tcl_console_results.png (T18)
